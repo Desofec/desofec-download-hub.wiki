@@ -1,5 +1,27 @@
 # Architecture Overview
+Sie
+[PAGE TITLE]
+     ↓
+# Architecture Overview
 
+[YOUR NEW SECTION]
+     ↓
+## Architecture Diagram
+![Architecture Diagram](link)
+
+[YOUR LISTS GO HERE]
+     ↓
+## System Structure
+(text)
+
+## Workflow Diagram
+(text)
+
+## Technical Stack
+(list)
+
+## Future Expansion
+(list)
 ## System Structure
 The Desofec Hub integrates ML and CAD tools through a unified workflow.
 
