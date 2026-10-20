@@ -1,18 +1,35 @@
 # Examples & Tutorials
 
-## Basic Usage Examples
-Step-by-step examples showing how to use the tools in Desofec Hub.
+## Basic Workflow Example
+A simple end-to-end example showing how to run a basic ML or CAD workflow inside Desofec Hub.
 
-## Tool Demonstrations
-Short demonstrations for ML tools, CAD tools, and automation scripts.
+## Tool Usage Examples
+Short demonstrations of how to use individual tools:
+- ML tool example
+- CAD automation example
+- Simulation example
 
-## Beginner Tutorials
-Guided tutorials for new users to learn the basics.
+## Step-by-Step Tutorials
+Guided tutorials that walk users through complete tasks:
+1. Preparing input data
+2. Running a workflow
+3. Inspecting results
+4. Saving outputs
+
+## Troubleshooting in Action
+Real examples of common issues and how they were solved:
+- Git clone failure
+- Tool fails to start
+- Python missing or misconfigured
+- GPU driver outdated
 
 ## Advanced Tutorials
-More complex workflows for experienced users.
+More complex workflows:
+- Multi-tool pipelines
+- CAD + ML combined workflows
+- GPU-accelerated simulations
 
 ## Planned Additions
 - Video walkthroughs
-- AI-assisted tutorials
 - Interactive examples
+- AI-generated tutorial steps
