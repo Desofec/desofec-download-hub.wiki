@@ -44,7 +44,12 @@ AI-Assisted Engineering Platform
 - Troubleshooting Assistant
 - Workflow Recommendation Engine
 
-## Future Goals
-- Multi-agent systems
-- Local RAG knowledge base
-- AI-powered engineering workflows
+### Planned AI Assistants
+
+- Desofec Engineering Assistant
+- CAD Design Assistant
+- Machine Learning Assistant
+- Simulation Assistant
+- Documentation Assistant
+- Learning Assistant
+- Project Planning Assistant
