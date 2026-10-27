@@ -6,6 +6,21 @@ AI-Assisted Engineering Platform
 
 # AI Integration Roadmap
 
+- CAD Assistant
+- ML Assistant
+- Troubleshooting Assistant
+- Workflow Recommendation Engine
+
+### Planned AI Assistants
+
+- Desofec Engineering Assistant
+- CAD Design Assistant
+- Machine Learning Assistant
+- Simulation Assistant
+- Documentation Assistant
+- Learning Assistant
+- Project Planning Assistant
+
 ## Phase 1 - Documentation Hub
 - Complete wiki documentation
 - Workflow examples
