@@ -2,6 +2,10 @@
 
 Welcome to the Desofec Hub Documentation Center.
 
+Use the sections below to navigate through tutorials, workflows, architecture documentation, troubleshooting guides, and creative coding resources.
+
+Welcome to the Desofec Hub Documentation Center.
+
 ## Getting Started
 - Installation Guide
 - Architecture Overview
