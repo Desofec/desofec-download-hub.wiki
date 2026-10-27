@@ -8,6 +8,7 @@ creative.background("#111")
 
 creative.circle(200, 200, 80, color="#FF00FF")
 creative.rect(300, 300, 120, 60, color="#00FFFF")
+
 creative.line(0, 0, 800, 600, color="#FFFFFF")
 
 creative.animate(() => {
