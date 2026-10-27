@@ -7,19 +7,25 @@ Use the sections below to navigate through tutorials, workflows, architecture do
 Welcome to the Desofec Hub Documentation Center.
 
 ## Getting Started
-- Installation Guide
-- Architecture Overview
-- Visual Integration
+
+- [[Installation Guide]]
+- [[Architecture Overview]]
+- [[Visual Integration]]
+
 
 ## Engineering Workflows
-- ML Workflow Example
-- CAD Automation Example
-- Simulation Pipeline Example
+
+- [[ML Workflow Example]]
+- [[CAD Automation Example]]
+- [[Simulation Pipeline Example]]
+
 
 ## Support
-- Troubleshooting & Diagnostics
-- Version History
+
+- [[Troubleshooting & Diagnostics]]
+- [[Version History]]
 
 ## Additional Resources
-- Creative Coding Guide
-- Footer
+
+- [[Creative Coding Guide]]
+- [[Footer]]
