@@ -35,8 +35,6 @@ AI-Assisted Engineering Platform
 ## Phase 3 - Local AI Assistant
 - Ollama integration
 - Local LLM deployment
-- Documentation assistant
-- Engineering assistant
 
 ## Phase 4 - AI Engineering Platform
 - CAD Assistant
