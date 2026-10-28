@@ -1,48 +1,40 @@
+## Vision
+
 Documentation Hub
-        ↓
+↓
 Engineering Knowledge Hub
-        ↓
+↓
 AI-Assisted Engineering Platform
 
-# AI Integration Roadmap
-
-- CAD Assistant
-- ML Assistant
-- Troubleshooting Assistant
-- Workflow Recommendation Engine
-
-### Planned AI Assistants
-
-- Desofec Engineering Assistant
-- CAD Design Assistant
-- Machine Learning Assistant
-- Simulation Assistant
-- Documentation Assistant
-- Learning Assistant
-- Project Planning Assistant
-
 ## Phase 1 - Documentation Hub
+
 - Complete wiki documentation
 - Workflow examples
 - Troubleshooting guides
+- Learning resources
 
 ## Phase 2 - Engineering Knowledge Hub
+
 - Searchable documentation
 - CAD learning resources
 - ML learning resources
-- Engineering reference materials
+- Engineering references
 
 ## Phase 3 - Local AI Assistant
+
 - Ollama integration
-- Local LLM deployment
+- Local knowledge base
+- Documentation assistant
+- Engineering assistant
 
 ## Phase 4 - AI Engineering Platform
+
 - CAD Assistant
 - ML Assistant
 - Troubleshooting Assistant
 - Workflow Recommendation Engine
 
-### Planned AI Assistants
+## Planned AI Assistants
 
 - Desofec Engineering Assistant
 - CAD Design Assistant
@@ -51,3 +43,9 @@ AI-Assisted Engineering Platform
 - Documentation Assistant
 - Learning Assistant
 - Project Planning Assistant
+
+## Future Goals
+
+- Multi-agent systems
+- Local RAG knowledge base
+- AI-powered engineering workflows
