@@ -1,4 +1,8 @@
-# Tool overview
+Explore: [[ML Workflow Example]] · [[Troubleshooting & Diagnostics]]
+
+Explore: [[CAD Automation Example]] · [[Simulation Pipeline Example]]
+
+Explore: [[Creative Coding Guide]](# Tool overview
 
 ## 🔧 ML Tools
 Tools for machine learning workflows including:
